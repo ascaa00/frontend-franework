@@ -1,0 +1,94 @@
+/* Mobile-first styling */
+
+/* Sidebar branding */
+.logo-circle {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(180deg,#2b63f6,#6a9bff);
+  color: white;
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+/* Sidebar specifics */
+.sidebar {
+  background: #2f3236;
+  color: #e6e8ea;
+}
+.sidebar .nav-link {
+  color: rgba(255,255,255,0.9);
+}
+.sidebar .nav-link.active {
+  background: rgba(255,255,255,0.03);
+  box-shadow: inset 3px 0 0 rgba(106,153,255,0.2);
+}
+
+/* Stat cards */
+.stat-card {
+  border-radius: 10px;
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.02);
+  transition: transform .12s ease;
+}
+.stat-card:hover { transform: translateY(-2px); }
+.stat-card .stat-label { font-size: .9rem; }
+.stat-card .stat-number { font-weight: 700; }
+
+/* Highlighted (overdue) */
+.stat-card.highlight {
+  border: 1.5px solid rgba(48, 81, 255, 0.45);
+  background: linear-gradient(180deg, rgba(255,255,255,0.98), #fff);
+  box-shadow: 0 6px 20px rgba(48,81,255,0.05);
+}
+
+/* Chart container subtle border */
+.card > canvas {
+  max-height: 100%;
+}
+
+/* Right stats list look */
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid #f0f2f5;
+}
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+/* Tasks list */
+#tasksList .list-group-item {
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* Global backgrounds and spacing */
+body {
+  background: #f6f7fb;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #222;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Make cards rounded and subtle border */
+.card {
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.04);
+}
+
+/* ensure min heights on big screens */
+@media (min-width: 1200px) {
+  .min-vh-100 { min-height: 100vh; }
+}
+
+/* fine tune list-group item spacing */
+.list-group-item {
+  background: transparent;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+/* small screens - reduce padding slightly */
+@media (max-width: 767.98px) {
+  main { padding: 1rem; }
+  .card { border-radius: 8px; }
+}
